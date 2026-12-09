@@ -1,0 +1,239 @@
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px; 
+}
+ 
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkblue;
+}
+
+/* p paragraph */
+p {
+    line-height: 1.5;
+}
+
+/* . class */
+.cheese {
+    background-color: white;
+    color: black;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* # is ID*/
+#top {
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+/* a is an anchor?? */
+nav a {
+    display: inline-block;
+    background-color: white;
+    color: darkblue;
+    margin: 5px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+/* ul is unordered list */
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+#elyse img {
+    display: block;
+    margin: 10px auto;
+}
+
+table {
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+/* th is table header td is table data */
+th, td {
+    padding: 10px;
+    border: 1px solid black;
+}
+
+/* th is just table header */
+th {
+    background-color: lightblue;
+}
+
+footer {
+    padding: 10px;
+    text-align: center;
+}
+
+/* NEWW STUFFFFF*/
+
+/* BASIC: grid layout */
+/* percent width + max-width */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* index page: 2 columns */
+.two-col {
+    grid-template-columns: 2fr 1fr;
+}
+
+/* fit grid cells */
+main .cheese {
+    width: 100%;
+    margin: 0;
+}
+
+/* span both columns */
+#facts {
+    grid-column: 1 / 3;
+}
+
+/* hover and focus */
+nav a:hover,
+nav a:focus {
+    background-color: darkblue;
+    color: white;
+    outline: 2px dashed orange;
+}
+
+/* ADVANCED: hover + focus for ALL links */
+a:hover,
+a:focus {
+    background-color: yellow;
+    color: black;
+    outline: 3px solid darkblue;
+}
+
+/* keyboard focus: form + audio */
+input:focus,
+audio:focus {
+    outline: 3px solid darkblue;
+    outline-offset: 2px;
+}
+
+/* NIELSEN FIX: Visibility of system status */
+/* BEFORE: nav looked the same on every page */
+/* AFTER: current page = bold + underline + thick border */
+nav a.current {
+    font-weight: bold;
+    text-decoration: underline;
+    border: 3px solid darkblue;
+}
+
+/* form spacing */
+.field {
+    margin-top: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 400px 1fr;
+}
+
+/* nav flexthingy */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* links wrap on phones */
+    gap: 10px;
+    text-align: center;
+}
+
+/* PROFICIENT: images fit the screen */
+main img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* audio fits the screen */
+audio {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* ---- hobbies page (was hobbies.css) ---- */
+
+/* cards together: 2 columns */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* card box */
+.card {
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* three columns desktop */
+@media (min-width: 1200px) {
+    .cards {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* photo: 400px, shrinks on phones */
+.media-photo {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ---- colton page (was colton.css) ---- */
+/* BREAKPOINT 700px: 2 columns -> 1 */
+/* below 700px the columns get under ~150px */
+@media (max-width: 700px) {
+    body {
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .two-col,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    /* no 2nd column to span */
+    #facts {
+        grid-column: auto;
+    }
+}

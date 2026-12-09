@@ -1,0 +1,44 @@
+/* cards together */
+.cards {
+	width: 90%;
+	max-width: 1000px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 10px;
+}
+
+/* card box */
+.card {
+	border: 1px solid black;
+	padding: 10px;
+}
+
+/* two columns tablet */
+@media (min-width: 768px) {
+	.cards {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+/* three columns desktop */
+@media (min-width: 1200px) {
+	.cards {
+		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
+
+/* media block */
+.media {
+	width: 90%;
+	max-width: 1000px;
+	margin: 20px auto;
+}
+
+/* photo stays in box */
+.media-photo {
+	max-width: 100%;
+	width: 100%;
+	height: auto;
+	display: block;
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+ 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colton &amp; Carson</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top">
+	<h1>Colton &amp; Carson</h1>
+	<p>This page explains how Colton and Carson are related.</p>
+</header>
+<!-- Nielsen fix: Visibility of system status -->
+<!-- BEFORE: nav gave no clue which page you are on -->
+<!-- AFTER: current page link gets class="current" + aria-current -->
+<nav>
+	<a href="index.html">About Carson</a>
+	<a href="hobbies.html">Carson hobbies</a>
+	<a href="colton.html" class="current" aria-current="page">Colton &amp; Carson</a>
+</nav>
+
+<main>
+	<!-- WAI fix: each section now has its own h2 heading -->
+	<section id="relationship" class="cheese">
+		<h2>Love at first sight (obviously)</h2>
+		<p>Colton and Carson met in Kise of our freashman year. It was love at first sight.</p>
+	</section>
+
+	<section id="camp" class="cheese">
+		<h2>Camp, Cru, and Chi Alpha</h2>
+		<p>Carson was a camp counsoler at Many point Scout camp,
+			and Colton went to Many point Scout camp for one year. In the years after, Carson has been a close friend of Colton's as they have both
+			been involved with their respective campus ministries: Cru and Chi Alpha.
+		</p>
+	</section>
+</main>
+
+</body>
+</html>

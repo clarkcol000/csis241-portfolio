@@ -1,0 +1,52 @@
+ <!doctype html>
+<html lang="en">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carson Hobbies</title>
+<link rel="stylesheet" href="hobbies.css">
+</head>
+
+<body>
+<h1>Carson's Hobbies</h1>
+<p><a href="index.html">Back to About Carson</a></p>
+
+<main class="cards">
+	<section class="card">
+		<h2>Volleyball</h2>
+		<p>Carson is really good at volleyball.</p>
+	</section>
+	<section class="card">
+		<h2>Hanging with Elyse</h2>
+		<p>Carson loves spending time with Elyse.</p>
+	</section>
+	<section class="card">
+		<h2>Taking Pictures</h2>
+		<p>Carson is always ready for a good picture.</p>
+	</section>
+</main>
+
+<section class="media">
+	<h2>Carson, looking good ;)</h2>
+	<picture>
+		<source srcset="Images/carson-photo.tiff" type="image/tiff">
+		<!-- 400w and 800w are real file widths -->
+		<img
+			src="Images/carson-800.jpg"
+			srcset="Images/carson-800.jpg 800w, Images/carson-400.jpg 400w"
+			sizes="90vw"
+			alt="Carson with wavy hair and gold glasses in a grey Strait Point shirt"
+			class="media-photo">
+	</picture>
+
+	<h2>Carson, is that you?</h2>
+
+	<audio controls>
+		<source src="media/horse.mp3" type="audio/mpeg">
+		Your browser does not support audio.
+		<a href="media/horse.mp3">Download horse.mp3</a>
+	</audio>
+</section>
+</body>
+</html>

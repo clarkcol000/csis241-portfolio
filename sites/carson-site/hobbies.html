@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head> 
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carson Hobbies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header id="top">
+	<h1>Carson's Hobbies</h1>
+	<p>This page is for friends who want to know what Carson does for fun (besides being Cooooool).</p>
+</header>
+<!-- Nielsen fix: Visibility of system status -->
+<!-- BEFORE: nav gave no clue which page you are on -->
+<!-- AFTER: current page link gets class="current" + aria-current -->
+<nav>
+	<a href="index.html">About Carson</a>
+	<a href="hobbies.html" class="current" aria-current="page">Carson hobbies</a>
+	<a href="colton.html">Colton &amp; Carson</a>
+</nav>
+
+
+<main>
+	<div class="cards">
+		<section class="card">
+			<h2>Volleyball</h2>
+			<p>Carson is really good at volleyball.</p>
+		</section>
+		<section class="card">
+			<h2>Hanging with Elyse</h2>
+			<p>Carson loves spending time with Elyse.</p>
+		</section>
+		<section class="card">
+			<h2>Taking Pictures</h2>
+			<p>Carson is always ready for a good picture.</p>
+		</section>
+	</div>
+
+	<section class="media cheese">
+		<h2>Carson, looking good ;)</h2>
+		<!-- TIFF first; JPEG is the fallback, MUST REFRESH -->
+		<picture>
+			<source srcset="Images/carson-photo.tiff" type="image/tiff">
+			<!-- 400w and 800w are real file widths -->
+			<!-- sizes = display width: 90vw on phones, 400px on big screens -->
+			<img
+				src="Images/carson-800.jpg"
+				srcset="Images/carson-400.jpg 400w, Images/carson-800.jpg 800w"
+				sizes="(max-width: 700px) 90vw, 400px"
+				alt="Carson with wavy hair and gold glasses in a grey Strait Point shirt"
+				class="media-photo">
+		</picture>
+	</section>
+
+	<section class="cheese">
+		<h2>Carson, is that you?</h2>
+
+		<audio controls>
+			<source src="media/horse.mp3" type="audio/mpeg">
+			Your browser does not support audio.
+			<a href="media/horse.mp3">Download horse.mp3</a>
+		</audio>
+		<!-- transcript for people who can't hear -->
+		<p><strong>Transcript:</strong> [Mysterious music playing. No words are spoken.]</p>
+	</section>
+</main>
+
+<footer>
+	<a href="#top">Back to top</a>
+</footer>
+</body>
+</html>
