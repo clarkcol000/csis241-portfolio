@@ -1,7 +1,9 @@
-# csis241-portfolio
+https://github.com/clarkcol000/csis241-portfolio.git
+
+csis241-portfolio
 csis241 class Web Design portfolio
 
-## My work
+My work
 
 Most of my labs built on the same About Carson site, so they're listed as incorporated into that site. The newest version is my Project 2 copy in sites/carson-site.
 
